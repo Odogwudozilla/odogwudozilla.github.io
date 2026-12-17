@@ -10,7 +10,7 @@ First useful milestone: **Proposed: owner sign-in → edit one project → priva
 
 | State | Stories | Meaning |
 | --- | ---: | --- |
-| done | 10 | Delivered with recorded evidence; grouped baseline items are not equal-sized units. |
+| done | 11 | Delivered with recorded evidence; grouped baseline items are not equal-sized units. |
 | ready | 2 | Planning work can begin; no application install or provisioning is authorised. |
 | waiting_owner | 1 | A specific owner decision is needed. |
 | blocked | 2 | Direct dependencies or decisions prevent starting. |
@@ -30,6 +30,19 @@ Counts are inventory, not percentage complete or effort estimates. Baseline stor
 Backend evidence last checked **2026-10-20**: Authenticated Supabase new-project page blocked at the two-active-free-project limit. Owner direction remains unanswered; no service was changed.
 
 ## Stories
+
+### Static maintenance
+
+#### STATIC-03 — Refresh the Fusion Almere case study
+
+**done · P1** | Depends on: BASE-02
+
+Show the current club website and the work behind the member portal.
+
+- The portfolio overview and case study reflect the public beta, custom domain and current implementation in clone commit 810abef.
+- The public homepage returned HTTP 200 and was captured for the case study. The local static build and all 78 checks pass on the pinned runtime. Merge and Pages publication are pending.
+
+Evidence: [https://club.fusionalmere.nl/](https://club.fusionalmere.nl/), [docs/partials/portfolio-section.html](../docs/partials/portfolio-section.html), [docs/partials/project-case-studies.html](../docs/partials/project-case-studies.html), [docs/assets/img/fusion-homepage.jpg](../docs/assets/img/fusion-homepage.jpg), [tests/responsive-images.test.mjs](../tests/responsive-images.test.mjs)
 
 ### Shipped static baseline
 

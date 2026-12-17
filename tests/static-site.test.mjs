@@ -281,7 +281,9 @@ test('curated projects have valid anchors and public-facing access labels', asyn
   }
   assert.doesNotMatch(html, /href="https:\/\/github.com\/Odogwudozilla\/(homewizard|fusion-almere-fc)"/);
   assert.match(await readFile(path.join(root, 'case-personal-product-watch.html'), 'utf8'), /href="https:\/\/personal-product-watch\.odogwu-naija\.workers\.dev\/demo"/);
-  assert.match(await readFile(path.join(root, 'case-fusion-almere-fc.html'), 'utf8'), /Public test site · MVP in development/);
+  const fusionCase = await readFile(path.join(root, 'case-fusion-almere-fc.html'), 'utf8');
+  assert.match(fusionCase, /href="https:\/\/club\.fusionalmere\.nl\/"[^>]*>Visit the club website/);
+  assert.doesNotMatch(fusionCase, /fusion-almere-fc-topaz\.vercel\.app/);
   assert.match(await readFile(path.join(root, 'case-homewizard-energy.html'), 'utf8'), /<ol class="energy-flow"[\s\S]*?Save readings in SQLite[\s\S]*?Upload to Supabase[\s\S]*?<\/ol>/);
   assert.doesNotMatch(html, /id="portfolio"[\s\S]*?Field data, brought together/);
 });

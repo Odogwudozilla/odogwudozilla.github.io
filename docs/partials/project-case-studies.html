@@ -88,60 +88,53 @@
       <div class="case-intro">
         <h3>Fusion Almere FC</h3>
         <dl class="case-brief">
-          <div><dt>Purpose</dt><dd><p>I’m building a football club platform for player registration, profiles, and member administration.</p></dd></div>
-          <div><dt>Approach</dt><dd><p>I’m developing the Angular front end and Spring Boot API, using Supabase for authentication and PostgreSQL for member records.</p></dd></div>
-          <div><dt>Status</dt><dd><p>Personal project · MVP (minimum viable product) in development, with a public test deployment. Repository is private.</p></dd></div>
+          <div><dt>Purpose</dt><dd><p>I’m building Fusion Almere FC’s public website and member portal. The site gives players a place to find training, teams and club news, while club staff can manage members, teams and payment records.</p></dd></div>
+          <div><dt>Approach</dt><dd><p>I work across the Angular front end and Spring Boot API, from public club pages to member permissions and spreadsheet imports.</p></dd></div>
+          <div><dt>Status</dt><dd><p>Personal project. The club website is in public beta. The repository is private.</p></dd></div>
         </dl>
-        <a class="project-code-link text-link" href="https://fusion-almere-fc-topaz.vercel.app/"
-                target="_blank" rel="noopener noreferrer">Open the test site <span aria-hidden="true">↗</span>
+        <a class="project-code-link text-link" href="https://club.fusionalmere.nl/"
+                target="_blank" rel="noopener noreferrer">Visit the club website <span aria-hidden="true">↗</span>
                 <span class="sr-only">(opens in a new tab)</span></a>
         <ul class="chip-list" aria-label="Club platform technologies">
-          <li>Java 21</li><li>Spring Boot</li><li>Angular</li><li>Supabase</li>
+          <li>Angular 21</li><li>PrimeNG</li><li>Tailwind CSS</li><li>Java 21</li><li>Spring Boot 3.5</li><li>Supabase</li><li>PostgreSQL</li><li>Brevo</li>
         </ul>
       </div>
 
         <div class="details-body">
           <div class="project-expanded">
             <figure class="project-visual club-visual">
-              <div class="visual-caption">Fusion Almere FC <span>Club administration</span></div>
+              <div class="visual-caption">Fusion Almere FC</div>
               <div class="club-browser">
                 <picture>
-                  <source type="image/webp"
-                    srcset="assets/img/fusion-platform-preview-440.webp 440w,
-                      assets/img/fusion-platform-preview-880.webp 880w,
-                      assets/img/fusion-platform-preview.webp 1265w"
+                  <img src="assets/img/fusion-homepage.jpg"
+                    srcset="assets/img/fusion-homepage-440.jpg 440w,
+                      assets/img/fusion-homepage-880.jpg 880w,
+                      assets/img/fusion-homepage.jpg 1265w"
                     sizes="(max-width: 420px) calc(100vw - 34px),
-                      (max-width: 760px) min(440px, calc(100vw - 82px)), 350px">
-                  <img src="assets/img/fusion-platform-preview.png" loading="lazy" decoding="async"
-                    width="1265" height="712" alt="The Fusion Almere FC test website,
-                    showing its club introduction and mission.">
+                      (max-width: 760px) min(440px, calc(100vw - 82px)), 350px"
+                    loading="lazy" decoding="async" width="1265" height="712"
+                    alt="Fusion Almere FC homepage with a squad photo and links to training and teams.">
                 </picture>
               </div>
-              <figcaption>Public test site · MVP in development</figcaption>
+              <figcaption>The public club homepage at club.fusionalmere.nl.</figcaption>
             </figure>
             <div class="project-content">
-              <ul class="project-highlights">
-                <li>Player registration and profile editing</li>
-                <li>Member search and role-based administration</li>
-                <li>Spring Boot API with Supabase authentication and PostgreSQL</li>
-              </ul>
               <h4>Registration and administration</h4>
-              <p>I’m developing the Angular front end and Spring Boot REST API.
-                Players can register and edit their profiles; administrators
-                can search member records and manage teams.</p>
+              <p>The member portal supports registration and profile editing. Club staff can search member records and manage teams. The API checks staff permissions and limits coaches to their assigned teams unless they have wider access.</p>
               <h4>Registration checks and email</h4>
-              <p>Registration checks for duplicate accounts and records an audit
-                trail. Notification emails are sent after the database transaction
-                commits, so a rolled-back registration does not trigger an email.</p>
+              <p>Registration checks for duplicate accounts and records where the registration came from. Supabase handles authentication, and Brevo delivers activation and other transactional emails.</p>
+              <h4>Public club content</h4>
+              <p>The public site covers teams, training and club news. Staff can manage news posts and Player of the Month entries in the admin area.</p>
+              <h4>Payment imports and member balances</h4>
+              <p>The imports hub brings in existing payment records from spreadsheets. Staff can match rows the import cannot link automatically to the correct member. Members can view their own balance and payment history.</p>
               <h4>Development status</h4>
-              <p>The MVP is still in development, with a public test deployment on Vercel and Render.
-                Membership features and payment-import workflows remain work in progress.</p>
+              <p>The club homepage is in public beta. The member and admin workflows described here are implemented in the project.</p>
+              <p>The Angular front end uses PrimeNG and Tailwind CSS and runs on Vercel. Render hosts the Java 21 and Spring Boot 3.5 API. Supabase provides PostgreSQL, Auth and Storage.</p>
 
             </div>
           </div>
 
         </div>
-
     </article>
 
 <article class="project-card card" id="energy-project">
