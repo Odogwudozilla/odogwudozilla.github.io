@@ -13,8 +13,8 @@ with Image.open(root / 'profile-professional.png') as source:
         source.convert('RGB').resize((width, height), Image.Resampling.LANCZOS).save(
             root / f'profile-professional-{width}.jpg', quality=85, optimize=True)
 
-with Image.open(root / 'fusion-platform-preview.png') as source:
+with Image.open(root / 'fusion-homepage.jpg') as source:
     for width in (440, 880):
         height = round(source.height * width / source.width)
         source.resize((width, height), Image.Resampling.LANCZOS).save(
-            root / f'fusion-platform-preview-{width}.webp', quality=85, method=6)
+            root / f'fusion-homepage-{width}.jpg', quality=85, optimize=True)

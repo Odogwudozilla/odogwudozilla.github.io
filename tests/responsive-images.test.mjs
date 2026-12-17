@@ -89,9 +89,9 @@ test('the deferred club screenshot offers smaller candidates and keeps reserved 
   assert.match(picture, /sizes="/);
   assert.match(picture, /loading="lazy" decoding="async"/);
   assert.match(picture, /width="1265" height="712"/);
-  const original = await stat(path.join(publicRoot, 'assets/img/fusion-platform-preview.webp'));
+  const original = await stat(path.join(publicRoot, 'assets/img/fusion-homepage.jpg'));
   for (const width of [440, 880]) {
-    const name = `fusion-platform-preview-${width}.webp`;
+    const name = `fusion-homepage-${width}.jpg`;
     assert.ok(picture.includes(`${name} ${width}w`));
     assert.ok((await stat(path.join(publicRoot, `assets/img/${name}`))).size < original.size);
   }
